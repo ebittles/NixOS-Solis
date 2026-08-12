@@ -15,7 +15,6 @@
 
   # Set your time zone.
   time.timeZone = "America/Chicago";
-
   services.getty.autologinUser = "ethan";
   services.displayManager.ly.enable = true;
   
@@ -31,7 +30,9 @@
     isNormalUser = true;
     extraGroups = [ "wheel" ]; # Enable ‘sudo’ for the user.
     packages = with pkgs; [
-	discord
+    	discord
+	    neovim
+      vscode
     ];
   };
 
